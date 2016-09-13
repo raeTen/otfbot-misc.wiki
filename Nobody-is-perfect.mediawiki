@@ -29,10 +29,10 @@ Antwort sollte schon zwingend wirklich richtig bzw. korrekt sein.
 
 Eine **NIP-Frage** ist…
   * … von den Anderen bestenfalls nicht richtig zu beantworten 
-(jedenfalls nicht ohne Hilfsmittel).
-  * … exotischer Natur, damit es eben keine reine Wissensfrage im Sinne von Allgemeinwissen ist.
-  * … so gestellt, dass eine Schnell-Recherche unmöglich ist, beispielsweise ein Link auf ein Bild und eine Frage dazu ist oft gut geeignet
-  * … Scherzfragen oder "offene" Fragen sind auch oft gut geeignet
+  * … exotischer Natur, keine reine Wissensfrage im Sinne von Allgemeinwissen
+  * … so gestellt, dass eine Schnell-Recherche unmöglich ist, 
+  * … beispielsweise ein Link auf ein Bild und eine Frage dazu 
+  * … eine Scherzfrage oder "offene" Fragen (auch oft gut geeignet)
   * … eine nachvollziehbare Assoziationsfage
   * … bitte vervollständigen
 
@@ -45,8 +45,9 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist [[htt
   * Die Wahl der richtigen Antwort wird mit 1 Punkt belohnt.
   * Die Wahl einer falschen Antwort wird mit 0 Punkten belohnt.
   * Mit **drei** Punkten **pro Antwort** wird derjenige belohnt, dessen Antwort von anderen gewählt wurde.
-  * Wer es schafft, mit seiner Antwort mindestens 3 weitere Spieler "hereinzulegen" bekommt **zwei** Punkte extra!
-  * Das eigene Erstellen der NIP-Frage+Antwort wird derzeit mit einem Punkt belohnt. (Ggf. werden es in Zukunft 2 sein)
+  * Bonus von 2 Punkten gibt es wenn 3 oder mehr eine "eigene" Antwort wählten
+  * Das Selbst-Erstellen der NIP-Frage + Antwort gibt 1 Punkt 
+
 
 Kleiner Hinweis zur Bewertung/Punkteverteilung:
   * Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll! ;-).
@@ -55,32 +56,32 @@ Kleiner Hinweis zur Bewertung/Punkteverteilung:
 
 ==== NIP Befehle Übersicht ====
 
-ich|huhu -> Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
-!startgame  Nur vor und in 1. Runde|Startet das Spiel ansich|
-!restartgame Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde|
-!abortgame Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde|
-!joingame  Ins laufende Spiel einsteigen
-!partgame  Aus dem Spiel aussteigen. Punkte bleiben erhalten und wandern in die Hall-of-fame
-!vote ende Startet ein Voting für das Spielende
-!status    Zeigt den aktuellen Status des Spieles an.
-!players   Zeigt die Mitspieler an [Nick1 Nick2 **Quiz-Meister** __**NIP-Admin**__]
-!halloffame [n Seite] Zeigt die Rangliste über alle Spiele (Seite ist begrenzt auf 8 Einträge)
-!hof=!halloffame 
-!place [Mitspieler] Zeigt eigenen Platz [oder von Mitspieler] in der "HallofFame"
-!favorits**  Zeigt die Statistik wer wie oft die Antworten von wem gewählt hat 
-!groupies = !favorits
-!scores Liefert die aktuelle Punkteverteilung des laufenden oder beendeten Spiels.
-!niphelp  Ausgabe einiger wichtiger Befehle|
-!rules Gibt den Link auf das Wiki aus|  
-!resetgame  Nach Übermittlung der **NIP-Frage** kann man die Frage ausbessern indem man sie neu sendet
-!kill Der **NIP-Admin** entzieht sich seiner "Pflichten" (spielt aber weiter mit) | 
+* ich|huhu -> Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
+* !startgame  Nur vor und in 1. Runde|Startet das Spiel ansich|
+* !restartgame Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde|
+* !abortgame Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde|
+* !joingame  Ins laufende Spiel einsteigen
+* !partgame  Aus dem Spiel aussteigen. Punkte bleiben erhalten und wandern in die Hall-of-fame
+* !vote ende Startet ein Voting für das Spielende
+* !status    Zeigt den aktuellen Status des Spieles an.
+*!players   Zeigt die Mitspieler an [Nick1 Nick2 **Quiz-Meister** __**NIP-Admin**__]
+*!halloffame [n Seite] Zeigt die Rangliste über alle Spiele (Seite ist begrenzt auf 8 Einträge)
+*!hof=!halloffame 
+*!place [Mitspieler] Zeigt eigenen Platz [oder von Mitspieler] in der "HallofFame"
+*!favorits**  Zeigt die Statistik wer wie oft die Antworten von wem gewählt hat 
+*!groupies = !favorits
+*!scores Liefert die aktuelle Punkteverteilung des laufenden oder beendeten Spiels.
+*!niphelp  Ausgabe einiger wichtiger Befehle|
+*!rules Gibt den Link auf das Wiki aus|  
+*!resetgame  Nach Übermittlung der **NIP-Frage** kann man die Frage ausbessern indem man sie neu sendet
+*!kill Der **NIP-Admin** entzieht sich seiner "Pflichten" (spielt aber weiter mit) | 
 
-!autoremove Hiermit wird  "[[#autoremove]]" ein/ausgeschaltet (nur Spiel-Admin)
-!splitpoints Hiermit wird das Anzeigen der Punkt-Aufschlüsselung ein/ausgeschaltet (nur Spiel-Admin)
-!gamespeed  Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.
+*!autoremove Hiermit wird  "[[#autoremove]]" ein/ausgeschaltet (nur Spiel-Admin)
+*!splitpoints Hiermit wird das Anzeigen der Punkt-Aufschlüsselung ein/ausgeschaltet (nur Spiel-Admin)
+*!gamespeed  Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.
 
 
-!nobody  Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden
-!nipme   Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank
-!skip_question  kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren
-!vote skip  Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
+*!nobody  Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden
+*!nipme   Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank
+*!skip_question  kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren
+*!vote skip  Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
