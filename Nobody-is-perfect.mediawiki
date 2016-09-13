@@ -1,6 +1,5 @@
 ====== Nobody is Perfect ======
 
-
 Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
 
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
@@ -50,8 +49,9 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist [[htt
 
 
 Kleiner Hinweis zur Bewertung/Punkteverteilung:
-  * Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll! ;-).
-  * Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
+a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll! ;-).
+
+b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
 
 ==== NIP Befehle Übersicht ====
@@ -86,6 +86,6 @@ Kleiner Hinweis zur Bewertung/Punkteverteilung:
 *!vote skip     Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
 
 Das Spiel beinhaltet noch weitere Befehle und Gimmicks, die hier nicht erklärt sind.
-Einfach mal testen!
+Einfach mal testen oder zusehen!
 
 irc://
