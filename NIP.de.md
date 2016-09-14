@@ -9,12 +9,13 @@ Das Wählen (quizzen) von richtigen (originären) Antworten resultiert in einem 
 Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 
 _Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spiel erklärt sich quasi beim Zuschauen selbst.
-irc://irc.iz-smart.net/#nip
+
+[NIP im IRC](irc://irc.iz-smart.net)
 ***
 
 
 
-Wer dennoch mehr wissen möchte:
+Wer vorher mehr wissen möchte, lese weiter ;-)
 
 >
 Hauptsächlich wird also nicht das Antworten selbst bepunktet, sondern derjenige der bei einer "falschen" Antwort der Kreativste war.
