@@ -1,6 +1,6 @@
-====== Nobody is Perfect ======
+#====== Nobody is Perfect ======
 
-Nobody is perfect. Conventional IRC-Quizzing could be branded relic.
+##Nobody is perfect. Conventional IRC-Quizzing could be branded relic.
 
 The IRC-Game **NIP** represents an innovative quiz program extraordinaire. 
 In contrast to conventional quiz programs the goal is not to answer a given **NIP-Question** by disposed general knowledge.
@@ -18,7 +18,7 @@ answer to the NIP-Question.
 They should be difficult and hard to be answered. Finally it's meaningless and no real advantage to use aids e.g. Internet to answer the question.
 
 
-===== Fundamentals =====
+###===== Fundamentals =====
 Anyone could start the game by !startgame and will become the **Game-Admin**, who has some more control on game functionalities.
 After all mates have joined the game, the bot will announce the **Quiz-Master** "randomly" but in turn. 
 The Quiz-Master turns into spectating the lap after he has completed his sole task to generate the **NIP-Question** and the origin answer.
@@ -30,8 +30,8 @@ an own self-made NIP-Question/Answer. The **Game-Admin** could set this reward t
 You won't need to know everything about the game, the bot conducts the game by verbosity.
 You'll pick up everything you should to know to be in by spectating two or three laps.
 
-===== Clues about NIP-question =====
-There is no nostrum on how to create these question. It's no fault if one comes up with apparently incapable NIP-questions. They could
+###===== Clues about NIP-question =====
+There is no nostrum on how to create these question. It's no fault if one comes up with apparently incapable **NIP-question**. They could
 produce fun as well. And the latter represents the main argument for any game, doesn't it?
 
 A **NIP-Question** is …
@@ -47,57 +47,59 @@ As mentioned above it is a good idea to have a few *NIP-Questions" ready right b
 A good resource for conceptions is to use wikipedias random articles [[https://en.wikipedia.org/wiki/Special:Random]]
 
 
-==== Rating ====
-  * The choice on the origin answer gives a score of 1
-  * The choice on a wrong custom answer gives a score of 0
-  * Three points per selected "wrong" answer for the author 
-  * A bonus of 2 points for the author is fired up if his answer has been selected more than 2 times. 
-  * Self-generating the **NIP-Question** is giving a score of 1
+###==== Rating ====
+  * The choice of the origin answer gives a score of 1
+  * The choice of a wrong custom answer gives a score of 0
+  * Three points per selected custom "wrong" answer for its author 
+  * A bonus of 2 points for the author is fired up if his custom "wrong" answer has been selected more than 2 times. 
+  * Self-generating the **NIP-Question** is giving a score of 1, using !nipme does not.
 
-Some hints on Scoring
-a) The scoring has been tested explicitly. Some situations could emerge confusion, e.g. the **Quiz-Master** votes an answer, and the author of this answer gets enraged about not getting score for. Well, the **Quiz-master** is not in game for the time he is **Quiz-Master**.
+###__Some hints on Scoring__
 
-b) Situations with equal answers are confusion-susceptible, too. After game lap, the bot resolves who gave which answer, so the scoring is reproducible.
+* The scoring has been tested explicitly. Some situations could emerge confusion, e.g. the **Quiz-Master** votes an answer, and the author of this answer gets enraged about not being scored for. Well, the **Quiz-master** is not in game for the time he is **Quiz-Master**, so (s)he could fire up a selection, but this is not going to be evaluated by the bot.
 
-c) There will be no rewards for mates with no given custom answer. There will be a hint during run of play.
+* Situations with equal answers are confusion-susceptible, too. After game lap, the bot resolves who gave which answer, so the scoring is reproducible.
 
-==== NIP commands overview ====
+* There will be no rewards for mates with no given custom answer. There will be a hint during run of play.
 
-*ich|huhu      Only at the beginning, the avowal to be in game
-*!startgame    First use starts the phase for collecting mates, second time it starts the game, hereinafter only !restartgame will be recognised
-*!restartgame  starts the next laps
-*!autorestart  The **Game-Admin** could decide to let the bot "!restartgame" automatically
-*!abortgame    The **Game-Admin** could end up the game, better all use !vote end, if no timelimit or laplimit has been set
-*!vote end     Well, self-explaining
-*!timelimit    Shows if a timelimit has been set. The **Game-Admin** could set it by appanding a time in minutes
-*!laplimit     Shows if a laplimit has been set. The **Game-Admin** could set it by appending an integer
-*!joingame     Joins a game
-*!partgame     Exit from game. Earned points will be saved (to hall of fame,too). Joining again is possible as well.
-*!vote ende    All the same if timelimit/laplimit is being set, this could be used to end a game before.
-*!status       Shows the state of game and necessary activities
-*!players      Shows who is in and how, Game-master is red, Game-admin underlined.
-*!hof [n page] Shows the ranking within hall of fame
-*!halloffame   Same
-*!place        Shows your ranking within hall-of-fame [or given nickname]
-*!favorits     Shows statistics about how many "3"-points one got from who
-*!groupies =   !favorits
-*!scores       Gives the actual distribution of Points (running or lastly finished game)
-*!niphelp      Well, some hints
-*!rules        Where to find THIS 
-*!resetgame    Could be used by Game-Master in case of whishing to edit the **NIP_Question** (and answer)
-*!kill         Game-Admin gets rid of himself, he could be still in game, after game settings (!autorestart) were made.
+###==== NIP commands overview ====
 
-*!autoremove   The **Game-Admin** could en/disabled autoremoving, which pictures removing mates with no signs of life.
-*!splitpoints  Default the bots resolves distribution of points in detail, the **Game-Admin** could disable it.
-*!gamespeed    Toggles between normal and fast. With "fast" forced response times a halved.
+* ich|huhu      Only at the beginning, the avowal to be in game
+* !startgame    First use starts the phase for collecting mates, second time it starts the game, hereinafter only 
+* !restartgame will be recognised
+* !restartgame  starts the next laps
+* !autorestart  The **Game-Admin** could decide to let the bot "!restartgame" automatically
+* !abortgame    The **Game-Admin** could end up the game, better all use !vote end, if no timelimit or laplimit has been set
+* !vote end     Well, self-explaining
+* !timelimit    Shows if a timelimit has been set. The **Game-Admin** could set it by appanding a time in minutes
+* !laplimit     Shows if a laplimit has been set. The **Game-Admin** could set it by appending an integer
+* !joingame     Joins a game
+* !partgame     Exit from game. Earned points will be saved (to hall of fame,too). Joining again is possible as well.
+* !vote ende    All the same if timelimit/laplimit is being set, this could be used to end a game before.
+* !status       Shows the state of game and necessary activities
+* !players      Shows who is in and how, Game-master is red, Game-admin underlined.
+* !hof [n page] Shows the ranking within hall of fame
+* !halloffame   Same
+* !place        Shows your ranking within hall-of-fame [or given nickname]
+* !favorits     Shows statistics about how many "3"-points one got from who
+* !groupies =   !favorits
+* !scores       Gives the actual distribution of Points (running or lastly finished game)
+* !niphelp      Well, some hints
+* !rules        Where to find THIS 
+* !resetgame    Could be used by Game-Master in case of whishing to edit the **NIP_Question** (and answer)
+* !kill         Game-Admin gets rid of himself, he could be still in game, after game settings (!autorestart) were made.
 
-*!nobody        en/disable the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)
-*!nipme         Generates the NIP-Question for the current Game-Master
-*!skip_question The **Game-Admin** could force another NIP-Question if a database-generated on is undesired
-*!vote skip     Well, voting for any mate to skip any NIP-Question
+* !autoremove   The **Game-Admin** could en/disabled autoremoving, which pictures removing mates with no signs of life.
+* !splitpoints  Default the bots resolves distribution of points in detail, the **Game-Admin** could disable it.
+* !gamespeed    Toggles between normal and fast. With "fast" forced response times a halved.
+
+* !nobody        en/disable the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)
+* !nipme         Generates the NIP-Question for the current Game-Master
+* !skip_question The **Game-Admin** could force another NIP-Question if a database-generated on is undesired
+* !vote skip     Well, voting for any mate to skip any NIP-Question
 
 There are more commands and gimmicks which are not explained at this point.
 Mostly because, surprising could be funny.
-Just have a look, and fun
+Just have a look or test it, and have fun:
 
 irc://
