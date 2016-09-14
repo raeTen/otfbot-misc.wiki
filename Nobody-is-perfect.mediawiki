@@ -3,7 +3,7 @@
 Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
 
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
-Also, die **falschen** Antworten sollten richtig "aussehen" für die anderen Mitspieler und dürfen auch völlig falsch im Sinne der Frage sein.
+Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "aussehen" und dürfen auch völlig falsch im Sinne der Frage sein.
 
 Das Erraten der richtigen Antwort resultiert in einem "Trostpunkt" für den Antwortgeber. Dagegen führt das Wählen einer "falschen" Antwort dazu, dass der Spieler, der diese "falsche Antwort" gegeben hat, mit 3 Punkten belohnt wird, und zwar pro Spieler die diese Antwort wählten. Wählten also 2 Spieler diese "falsche" Antwort eines Spielers, gibt es 2*3 Punkte für diesen Spieler. Sind es gar drei oder mehr kommt noch ein Bonus von 2 Punkten hinzu. Es ist daher sehr lohnenswert beim Erstellen von "falschen" Antworten kreativ zu sein, und zwar so, dass eben möglichst viele Spieler auf die eigene Antwort "hereinfallen".
 Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
@@ -51,15 +51,16 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist [[htt
 Kleiner Hinweis zur Bewertung/Punkteverteilung:
 a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll! ;-).
 
-b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
+b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was im Spielverlaulf keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
 
 ==== NIP Befehle Übersicht ====
 
 *ich|huhu      Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
-*!startgame    Nur vor und in 1. Runde|Startet das Spiel ansich|
-*!restartgame  Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde|
-*!abortgame    Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde|
+*!startgame    Nur vor und in 1. Runde|Startet das Spiel ansich
+*!restartgame  Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde
+*!autorestart  Der Game-Admin kann damit ein automatisches !restartgame aktivieren.
+*!abortgame    Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde
 *!joingame     Ins laufende Spiel einsteigen
 *!partgame     Aus dem Spiel aussteigen. Punkte bleiben erhalten und wandern in die Hall-of-fame
 *!vote ende    Startet ein Voting für das Spielende
