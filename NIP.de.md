@@ -1,6 +1,6 @@
-====== Nobody is Perfect ======
+#====== Nobody is Perfect ======
 
-Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
+##Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
 
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
 Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "aussehen" und dürfen auch völlig falsch im Sinne der Frage sein.
@@ -11,7 +11,7 @@ Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 Hauptsächlich wird also nicht das Antworten selbst bepunktet, sondern derjenige der bei einer "falschen" Antwort der Kreativste war.
 Daraus ergibt sich auch, dass die eigentliche Haupt-Frage samt Antwort (NIP-Frage) im Idealfall schwer bis gar nicht, bzw. aus einem Allgemeinwissen heraus beantwortbar ist. Es bringt in dem Spiel wenig Vorteile viel zu wissen, oder gar während des Spieles im Internet nach Antworten zu suchen, man bekommt mit der "richtigen" Antwort nur einen Punkt. Darum geht es also nicht.
 
-===== Grundsätzliches =====
+###===== Grundsätzliches =====
 Es gibt einen wechselnden **"Quiz-Meister"** und einen **"Spiel-Admin"**
 Derjenige, der das Spiel mit **!startgame** startet, wird automatisch der **"Spiel-Admin"**. Dieser hat im Verlaufe des Spieles erweiterte Möglichkeiten den NIP-Bot zu steuern.
 Der **"Quiz-Meister"** wird in einer chaotischen generierten Reihenfolge aus allen teilnehmenden Mitspielern vom Bot gewählt und hat in der entsprechenden Runde 'nur' die Aufgabe die **NIP-Frage** zu stellen und die richtige Antwort abzuliefern.
@@ -21,7 +21,7 @@ Der reihum gewählte **Quiz-Meister** nimmt ohnehin an der Runde selbst nicht te
 
 Zum Mitspielen braucht man eigentlich nur noch wissen, wie so eine **NIP-Frage** idealerweise aussieht und wie man diese generiert. Mit etwas Kreativität und 1-2 Runden im IRC-Kanal zuschauen hat man schnell heraus, wie das Spiel funktioniert und wie sehr es dann Spaß macht.
 
-===== Kriterien für NIP-Fragen =====
+###===== Kriterien für NIP-Fragen =====
 Es gibt für die **NIP-Fragen** kein Rezept, hier wird versucht zu erklären, wie so eine Frage auszusehen hat.
 Entscheidend ist schon, dass diese Hauptfrage zwar nicht adhoc nachvollziehbar beantwortbar sein sollte, aber die
 Antwort sollte schon zwingend wirklich richtig bzw. korrekt sein.
@@ -43,7 +43,7 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist
 [[https://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite]]
 
 
-==== Bewertung ====
+###==== Bewertung ====
   * Die Wahl der richtigen Antwort wird mit 1 Punkt belohnt.
   * Die Wahl einer falschen Antwort wird mit 0 Punkten belohnt.
   * Mit **drei** Punkten **pro Antwort** wird derjenige belohnt, dessen Antwort von anderen gewählt wurde.
@@ -61,7 +61,7 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 
 
 
-==== NIP Befehle Übersicht ====
+###==== NIP Befehle Übersicht ====
 
 *ich|huhu      Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
 *!startgame    Nur vor und in 1. Runde|Startet das Spiel ansich
@@ -94,6 +94,6 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 *!vote skip     Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
 
 Das Spiel beinhaltet noch weitere Befehle und Gimmicks, die hier nicht erklärt sind.
-Einfach mal testen oder zusehen!
+Einfach mal testen oder zusehen und Spaß haben!
 
 irc://
