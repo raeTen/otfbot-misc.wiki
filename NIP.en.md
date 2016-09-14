@@ -18,6 +18,12 @@ answer to the NIP-Question.
 They should be difficult and hard to be answered. Finally it's meaningless and no real advantage to use aids e.g. Internet to answer the question.
 
 
+_You won't need more information about this game, you'll pickup everything by spectating for a short time_
+
+[IRC NIP channel](irc://irc.iz-smart.net)
+
+If you like to know more beforehand, just read on:
+
 ###===== Fundamentals =====
 Anyone could start the game by !startgame and will become the **Game-Admin**, who has some more control on game functionalities.
 After all mates have joined the game, the bot will announce the **Quiz-Master** "randomly" but in turn. 
