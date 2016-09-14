@@ -21,7 +21,7 @@ Hauptsächlich wird also nicht das Antworten selbst bepunktet, sondern derjenige
 Daraus ergibt sich auch, dass die eigentliche Haupt-Frage samt Antwort (NIP-Frage) im Idealfall schwer bis gar nicht, bzw. aus einem Allgemeinwissen heraus beantwortbar ist. Es bringt in dem Spiel wenig Vorteile viel zu wissen, oder gar während des Spieles im Internet nach Antworten zu suchen, man bekommt mit der "richtigen" Antwort nur einen Punkt. Darum geht es also nicht.
 
 ###===== Grundsätzliches =====
-Es gibt einen wechselnden **"Quiz-Meister"** und einen **"Spiel-Admin"**
+Es gibt einen wechselnden **"Quiz-Meister"** und einen **"Spiel-Admin"**.
 Derjenige, der das Spiel mit **!startgame** startet, wird automatisch der **"Spiel-Admin"**. Dieser hat im Verlaufe des Spieles erweiterte Möglichkeiten den NIP-Bot zu steuern.
 Der **"Quiz-Meister"** wird in einer chaotischen generierten Reihenfolge aus allen teilnehmenden Mitspielern vom Bot gewählt und hat in der entsprechenden Runde 'nur' die Aufgabe die **NIP-Frage** zu stellen und die richtige Antwort abzuliefern.
 Es gibt in der neusten Version sogar die Möglichkeit, das Erstellen der **NIP-Frage** dem Bot zu überlassen,
