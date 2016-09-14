@@ -48,7 +48,7 @@ Eine **NIP-Frage** ist…
   * … eine Scherzfrage oder "offene" Fragen (auch oft gut geeignet)
   * … eine nachvollziehbare Assoziationsfage
   * … bitte vervollständigen
->
+
 Diese Liste bitte vervollständigen und ggf. konkrete Beispiele geben.
 Es gibt jedenfalls nur Kriterien und kein Patentrezept.
 Und es ist durchaus sinnvoll, wenn jeder Mitspieler im Vorfeld bereits 3-4 **NIP-Fragen** parat hat.
