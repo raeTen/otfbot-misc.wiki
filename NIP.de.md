@@ -1,6 +1,6 @@
 #[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
 
-##Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
+##Nobody is perfect. Konventionelles IRC-Quizzing war gestern …
 
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
 Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "aussehen" und dürfen auch völlig falsch im Sinne der Frage sein.
@@ -8,8 +8,8 @@ Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "au
 Das Wählen (quizzen) von richtigen (originären) Antworten resultiert in einem "Trostpunkt" für den Antwort-wählenden Spieler. Dagegen führt das Wählen einer "falschen" Antwort dazu, dass der Spieler, der diese "falsche Antwort" gegeben hat, mit 3 Punkten belohnt wird, und zwar pro Spieler die diese Antwort wählten. Wählten also 2 Spieler diese "falsche" Antwort eines Spielers, gibt es 2*3 Punkte für diesen Spieler. Sind es gar drei oder mehr kommt noch ein Bonus von 2 Punkten hinzu. Es ist daher sehr lohnenswert beim Erstellen von "falschen" Antworten kreativ zu sein, und zwar so, dass eben möglichst viele Spieler auf die eigene Antwort "hereinfallen".
 Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 
-__Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen.__ Das Spiel erklärt sich quasi beim Zuschauen selbst.
-
+_Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spiel erklärt sich quasi beim Zuschauen selbst.
+irc://irc.iz-smart.net/#nip
 ***
 
 
@@ -57,16 +57,16 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist
   * Die Wahl einer falschen Antwort wird mit 0 Punkten belohnt.
   * Mit **drei** Punkten **pro Antwort** wird derjenige belohnt, dessen Antwort von anderen gewählt wurde.
   * Bonus von 2 Punkten gibt es wenn 3 oder mehr eine "eigene" Antwort wählten
-  * Das Selbst-Erstellen der NIP-Frage + Antwort gibt 1 Punkt 
+  * Das Selbst-Erstellen der NIP-Frage + Antwort gibt 1 Punkt (oder 2 wenn so konfiguriert)
 
 
-Kleiner Hinweis zur Bewertung/Punkteverteilung:
+_Kleiner Hinweis zur Bewertung/Punkteverteilung:_
 
 a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll! ;-).
 
 b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was im Spielverlaulf keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
-c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv.
+c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv. Das wäre dann aber auch nur immer ein Punkt für die richtige Antwort
 
 
 
@@ -104,5 +104,3 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 
 Das Spiel beinhaltet noch weitere Befehle und Gimmicks, die hier nicht erklärt sind.
 Einfach mal testen oder zusehen und dann mitmachen und Spaß haben!
-
-irc://irc.iz-smart.net/#nip
