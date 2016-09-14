@@ -20,7 +20,7 @@ They should be difficult and hard to be answered. Finally it's meaningless and n
 
 _You won't need more information about this game, you'll pickup everything by spectating for a short time_
 
-[NIP via iz-smart webchat (browser)](https://webirc2.iz-smart.net/?nick=NIPwebchatter?#nip)
+[NIP via iz-smart webchat (browser)](https://webirc2.iz-smart.net/?encoding=utf&nick=Nippie?#nip)
 
 [NIP via mibbit webchat (browser)](http://widget01.mibbit.com/?server=irc.iz-smart.net&channel=%23nip&noServerNotices=true&noServerMotd=true&forcePrompt=true)
 
