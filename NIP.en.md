@@ -66,15 +66,14 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 
 * ich|huhu      Only at the beginning, the avowal to be in game
 * (!)startgame    First use starts the phase for collecting mates, second time it starts the game, hereinafter only 
-* (!)restartgame will be recognised
-* (!)restartgame  starts the next laps
+* (!)restartgame will be recognised which starts the next laps. In that way, the game could be paused.
 * (!)autorestart  The **Game-Admin** could decide to let the bot "!restartgame" automatically
-* (!)abortgame    The **Game-Admin** could end up the game, better all use !vote end, if no timelimit or laplimit has been set
+* (!)abortgame    The **Game-Admin** could end up the game, better all use !vote end, if no timelimit or laplimit has been set. If a limit has been set, it takes place what hits first. (time/laplimit vote end or abortgame)
 * (!)vote end     Well, self-explaining
-* (!)timelimit    Shows if a timelimit has been set. The **Game-Admin** could set it by appanding a time in minutes
+* (!)timelimit    Shows if a timelimit has been set. The **Game-Admin** could set it by appending a time in minutes
 * (!)laplimit     Shows if a laplimit has been set. The **Game-Admin** could set it by appending an integer
-* (!)joingame     Joins a game
-* (!)partgame     Exit from game. Earned points will be saved (to hall of fame,too). Joining again is possible as well.
+* (!)joingame     Mate joins a game
+* (!)partgame     Mate exits from game. Earned points will be saved (to hall of fame,too). Joining again to continue is possible as well while the game is running.
 * (!)vote ende    All the same if timelimit/laplimit is being set, this could be used to end a game before.
 * (!)status       Shows the state of game and necessary activities
 * (!)players      Shows who is in and how, Game-master is red, Game-admin underlined.
