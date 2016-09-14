@@ -1,4 +1,4 @@
-#====== Nobody is Perfect ======
+#[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
 
 ##Nobody is perfect. Herkömmliches IRC-Quizzing war gestern...
 
@@ -63,35 +63,35 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 
 ###==== NIP Befehle Übersicht ====
 
-*ich|huhu      Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
-*!startgame    Nur vor und in 1. Runde|Startet das Spiel ansich
-*!restartgame  Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde
-*!autorestart  Der Game-Admin kann damit ein automatisches !restartgame aktivieren.
-*!abortgame    Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde
-*!joingame     Ins laufende Spiel einsteigen
-*!partgame     Aus dem Spiel aussteigen. Punkte bleiben erhalten und wandern in die Hall-of-fame
-*!vote ende    Startet ein Voting für das Spielende
-*!status       Zeigt den aktuellen Status des Spieles an.
-*!players      Zeigt die Mitspieler an [Nick1 Nick2 **Quiz-Meister** __**NIP-Admin**__]
-*!hof [n Seite] Zeigt die Rangliste über alle Spiele (Seite ist begrenzt auf 8 Einträge)
-*!hof=!halloffame 
-*!place         Zeigt eigenen Platz [oder von angegebenen Mitspieler] in der "HallofFame"
-*!favorits      Zeigt die Statistik wer wie oft die Antworten von wem gewählt hat 
-*!groupies =    !favorits
-*!scores        Liefert die aktuelle Punkteverteilung des laufenden oder beendeten Spiels.
-*!niphelp       Ausgabe einiger wichtiger Befehle
-*!rules         Gibt den Link auf das Wiki aus|  
-*!resetgame     Nach Übermittlung der **NIP-Frage** kann man die Frage ausbessern indem man sie neu sendet
-*!kill          Der **NIP-Admin** entzieht sich seiner "Pflichten" (kann weiter mitspielen)
+* (!)ich|huhu      Nur in der 1. Runde - Die Bekundung zur Teilnahme am Spiel
+* (!)startgame    Nur vor und in 1. Runde|Startet das Spiel ansich
+* (!)restartgame  Ab der 2. Runde immer am Runden-Ende |Startet eine weitere Runde
+* (!)autorestart  Der Game-Admin kann damit ein automatisches !restartgame aktivieren.
+* (!)abortgame    Ab der 2. Runde jederzeit|Beendet das Spiel am Ende der laufenden Runde
+* (!)joingame     Ins laufende Spiel einsteigen
+* (!)partgame     Aus dem Spiel aussteigen. Punkte bleiben erhalten und wandern in die Hall-of-fame
+* (!)vote ende    Startet ein Voting für das Spielende
+* (!)status       Zeigt den aktuellen Status des Spieles an.
+* (!)players      Zeigt die Mitspieler an [Nick1 Nick2 **Quiz-Meister** __**NIP-Admin**__]
+* (!)hof [n Seite] Zeigt die Rangliste über alle Spiele (Seite ist begrenzt auf 8 Einträge)
+* (!)hof=!halloffame 
+* (!)place         Zeigt eigenen Platz [oder von angegebenen Mitspieler] in der "HallofFame"
+* (!)favorits      Zeigt die Statistik wer wie oft die Antworten von wem gewählt hat 
+* (!)groupies =    !favorits
+* (!)scores        Liefert die aktuelle Punkteverteilung des laufenden oder beendeten Spiels.
+* (!)niphelp       Ausgabe einiger wichtiger Befehle
+* (!)rules         Gibt den Link auf das Wiki aus|  
+* (!)resetgame     Nach Übermittlung der **NIP-Frage** kann man die Frage ausbessern indem man sie neu sendet
+* (!)kill          Der **NIP-Admin** entzieht sich seiner "Pflichten" (kann weiter mitspielen)
 
-*!autoremove    Hiermit wird  "autoremove" ein/ausgeschaltet (nur Spiel-Admin)
-*!splitpoints   Hiermit wird das Anzeigen der Punkt-Aufschlüsselung ein/ausgeschaltet (nur Spiel-Admin)
-*!gamespeed     Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.
+* (!)autoremove    Hiermit wird  "autoremove" ein/ausgeschaltet (nur Spiel-Admin)
+* (!)splitpoints   Hiermit wird das Anzeigen der Punkt-Aufschlüsselung ein/ausgeschaltet (nur Spiel-Admin)
+* (!)gamespeed     Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.
 
-*!nobody        Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden
-*!nipme         Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank
-*!skip_question kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren
-*!vote skip     Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
+* (!)nobody        Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden
+* (!)nipme         Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank
+* (!)skip_question kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren
+* (!)vote skip     Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
 
 Das Spiel beinhaltet noch weitere Befehle und Gimmicks, die hier nicht erklärt sind.
 Einfach mal testen oder zusehen und Spaß haben!
