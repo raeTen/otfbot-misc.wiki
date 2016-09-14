@@ -38,7 +38,10 @@ Eine **NIP-Frage** ist…
 Diese Liste bitte vervollständigen und ggf. konkrete Beispiele geben.
 Es gibt jedenfalls nur Kriterien und kein Patentrezept.
 Und es ist durchaus sinnvoll, wenn jeder Mitspieler im Vorfeld bereits 3-4 **NIP-Fragen** parat hat.
-Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist [[http://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite|Wikipedia Zufallsartikel]]
+Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist
+
+[[https://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite]]
+
 
 ==== Bewertung ====
   * Die Wahl der richtigen Antwort wird mit 1 Punkt belohnt.
