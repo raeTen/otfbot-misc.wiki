@@ -5,9 +5,18 @@
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
 Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "aussehen" und dürfen auch völlig falsch im Sinne der Frage sein.
 
-Das Wählen von richtigen (originären) Antworten resultiert in einem "Trostpunkt" für den Antwort-wählenden Spieler. Dagegen führt das Wählen einer "falschen" Antwort dazu, dass der Spieler, der diese "falsche Antwort" gegeben hat, mit 3 Punkten belohnt wird, und zwar pro Spieler die diese Antwort wählten. Wählten also 2 Spieler diese "falsche" Antwort eines Spielers, gibt es 2*3 Punkte für diesen Spieler. Sind es gar drei oder mehr kommt noch ein Bonus von 2 Punkten hinzu. Es ist daher sehr lohnenswert beim Erstellen von "falschen" Antworten kreativ zu sein, und zwar so, dass eben möglichst viele Spieler auf die eigene Antwort "hereinfallen".
+Das Wählen (quizzen) von richtigen (originären) Antworten resultiert in einem "Trostpunkt" für den Antwort-wählenden Spieler. Dagegen führt das Wählen einer "falschen" Antwort dazu, dass der Spieler, der diese "falsche Antwort" gegeben hat, mit 3 Punkten belohnt wird, und zwar pro Spieler die diese Antwort wählten. Wählten also 2 Spieler diese "falsche" Antwort eines Spielers, gibt es 2*3 Punkte für diesen Spieler. Sind es gar drei oder mehr kommt noch ein Bonus von 2 Punkten hinzu. Es ist daher sehr lohnenswert beim Erstellen von "falschen" Antworten kreativ zu sein, und zwar so, dass eben möglichst viele Spieler auf die eigene Antwort "hereinfallen".
 Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 
+__Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen.__ Das Spiel erklärt sich quasi beim Zuschauen selbst.
+
+***
+
+
+
+Wer dennoch mehr wissen möchte:
+
+>
 Hauptsächlich wird also nicht das Antworten selbst bepunktet, sondern derjenige der bei einer "falschen" Antwort der Kreativste war.
 Daraus ergibt sich auch, dass die eigentliche Haupt-Frage samt Antwort (NIP-Frage) im Idealfall schwer bis gar nicht, bzw. aus einem Allgemeinwissen heraus beantwortbar ist. Es bringt in dem Spiel wenig Vorteile viel zu wissen, oder gar während des Spieles im Internet nach Antworten zu suchen, man bekommt mit der "richtigen" Antwort nur einen Punkt. Darum geht es also nicht.
 
@@ -34,7 +43,7 @@ Eine **NIP-Frage** ist…
   * … eine Scherzfrage oder "offene" Fragen (auch oft gut geeignet)
   * … eine nachvollziehbare Assoziationsfage
   * … bitte vervollständigen
-
+>
 Diese Liste bitte vervollständigen und ggf. konkrete Beispiele geben.
 Es gibt jedenfalls nur Kriterien und kein Patentrezept.
 Und es ist durchaus sinnvoll, wenn jeder Mitspieler im Vorfeld bereits 3-4 **NIP-Fragen** parat hat.
@@ -57,7 +66,7 @@ a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt man
 
 b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was im Spielverlaulf keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
-c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv darauf hin.
+c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv.
 
 
 
@@ -91,9 +100,9 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 * (!)nobody        Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden
 * (!)nipme         Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank
 * (!)skip_question kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren
-* (!)vote skip     Können alle Mitspieler anwenden um die NIP-Frage aus der Datenbank zu "erneuern"
+* (!)vote skip     Können alle Mitspieler anwenden um jede NIP-Frage "abzulehnen"
 
 Das Spiel beinhaltet noch weitere Befehle und Gimmicks, die hier nicht erklärt sind.
-Einfach mal testen oder zusehen und Spaß haben!
+Einfach mal testen oder zusehen und dann mitmachen und Spaß haben!
 
-irc://
+irc://irc.iz-smart.net/#nip
