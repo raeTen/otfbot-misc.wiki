@@ -10,7 +10,9 @@ Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 
 _Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spiel erklärt sich quasi beim Zuschauen selbst.
 
-[NIP im IRC](irc://irc.iz-smart.net)
+[NIP im IRC für nativen Client](irc://irc.iz-smart.net)
+
+[NIP via mibbit webchat im Browser](http://widget01.mibbit.com/?server=irc.iz-smart.net&channel=%23nip&noServerNotices=true&noServerMotd=true&forcePrompt=true)
 ***
 
 
