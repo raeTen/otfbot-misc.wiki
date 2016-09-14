@@ -20,6 +20,8 @@ They should be difficult and hard to be answered. Finally it's meaningless and n
 
 _You won't need more information about this game, you'll pickup everything by spectating for a short time_
 
+[NIP via iz-smart webchat (browser)](https://webirc2.iz-smart.net/?nick=NIPwebchatter?#nip)
+
 [IRC NIP channel](irc://irc.iz-smart.net)
 
 If you like to know more beforehand, just read on:
