@@ -76,17 +76,17 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 * (!)partgame     Mate exits from game. Earned points will be saved (to hall of fame,too). Joining again to continue is possible as well while the game is running.
 * (!)vote ende    All the same if timelimit/laplimit is being set, this could be used to end a game before.
 * (!)status       Shows the state of game and necessary activities
-* (!)players      Shows who is in and how, Game-master is red, Game-admin underlined.
+* (!)players      Shows who is in and how, Game-master is coloured red, Game-admin is underlined.
 * (!)hof [n page] Shows the ranking within hall of fame
-* (!)halloffame   Same
-* (!)place        Shows your ranking within hall-of-fame [or given nickname]
+* (!)halloffame   Same as above
+* (!)place        Shows your ranking within hall-of-fame [or any given nickname]
 * (!)favorits     Shows statistics about how many "3"-points one got from who
 * (!)groupies =   !favorits
-* (!)scores       Gives the actual distribution of Points (running or lastly finished game)
+* (!)scores       Gives the actual distribution of points (running or lastly finished game)
 * (!)niphelp      Well, some hints
 * (!)rules        Where to find THIS 
 * (!)resetgame    Could be used by Game-Master in case of whishing to edit the **NIP_Question** (and answer)
-* (!)kill         Game-Admin gets rid of himself, he could be still in game, after game settings (!autorestart) were made.
+* (!)kill         Game-Admin gets rid of himself, he could be still in game, after game settings (!autorestart) were made. Or any other mate could overtake Game-Admin status by (!)re(startgame)
 
 * (!)autoremove   The **Game-Admin** could en/disabled autoremoving, which pictures removing mates with no signs of life.
 * (!)splitpoints  Default the bots resolves distribution of points in detail, the **Game-Admin** could disable it.
@@ -94,7 +94,7 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 
 * (!)nobody        en/disable the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)
 * (!)nipme         Generates the NIP-Question for the current Game-Master
-* (!)skip_question The **Game-Admin** could force another NIP-Question if a database-generated on is undesired
+* (!)skip_question The **Game-Admin** could force another NIP-Question if a database-generated one is undesired
 * (!)vote skip     Well, voting for any mate to skip any NIP-Question
 
 There are more commands and gimmicks which are not explained at this point.
