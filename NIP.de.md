@@ -1,6 +1,6 @@
 #[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip3.png|alt=NIP]]
 
-##N0b0die is perfect. Konventionelles IRC-Quizzing war gestern …
+##NoHead is perfect. Konventionelles IRC-Quizzing war gestern …
 
 Das Spiel **NIP** ist ein neuartiges Quiz der Extraklasse und wird im IRC gespielt. Es geht bei diesem Quiz weniger um das Wissen einer richtigen Antwort, sondern darum, mit einer selbst erstellten "falschen" Antwort auf eine gegebene **NIP-Frage**, die anderen Mitspieler von der Richtigkeit der *eigenen* Antwort zu überzeugen um genau damit die meisten Punkte zu erzielen. Diese "falsche" Antwort muss nicht zwingend wirklich falsch sein, es gibt Fälle, da ist mit einem anderen Wort das gleiche wie in der "echten" Antwort gemeint.
 Also, die **falschen** Antworten sollten für die anderen Mitspieler richtig "aussehen" und dürfen auch völlig falsch im Sinne der Frage sein.
