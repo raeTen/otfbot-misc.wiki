@@ -1,4 +1,4 @@
-#[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
+#[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip2.png|alt=NIP]]
 
 ##Nobody is perfect. Konventionelles IRC-Quizzing war gestern …
 
@@ -21,7 +21,7 @@ _Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spie
 
 Wer vorher mehr wissen möchte, lese weiter ;-)
 
->
+
 Hauptsächlich wird also nicht das Antworten selbst bepunktet, sondern derjenige der bei einer "falschen" Antwort der Kreativste war.
 Daraus ergibt sich auch, dass die eigentliche Haupt-Frage samt Antwort (NIP-Frage) im Idealfall schwer bis gar nicht, bzw. aus einem Allgemeinwissen heraus beantwortbar ist. Es bringt in dem Spiel wenig Vorteile viel zu wissen, oder gar während des Spieles im Internet nach Antworten zu suchen, man bekommt mit der "richtigen" Antwort nur einen Punkt. Darum geht es also nicht.
 
