@@ -10,7 +10,7 @@ Das ist quasi der Sinn des Spiels, der eine Menge Spaß bringt.
 
 _Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spiel erklärt sich quasi beim Zuschauen selbst.
 
-[NIP im IRC für nativen Client](irc://irc.iz-smart.net)
+[NIP im IRC für nativen Client](irc://irc.iz-smart.net/#nip)
 
 [NIP via iz-smart webchat im Browser](https://webirc2.iz-smart.net/?nick=NIPwebchatter&encoding=utf8?#nip)
 
