@@ -1,6 +1,6 @@
 #[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip3.png|alt=NIP]]
 
-##N0b0die is perfect. Conventional IRC-Quizzing could be branded relic.
+##NoHead is perfect. Conventional IRC-Quizzing could be branded relic.
 
 The IRC-Game **NIP** represents an innovative quiz program extraordinaire. 
 In contrast to conventional quiz programs the goal is not to answer a given **NIP-Question** by disposed general knowledge.
