@@ -1,4 +1,4 @@
-[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
+[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip2.png|alt=NIP]]
 # Übersicht Overview
 ###[Deutsche Beschreibung des Spiels](https://github.com/raeTen/otfbot-misc/wiki/NIP.de)
 ###[English description of the game](https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
