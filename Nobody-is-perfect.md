@@ -1,10 +1,10 @@
 [[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
-# Overview
+# Übersicht Overview
 ###[Deutsche Beschreibung](https://github.com/raeTen/otfbot-misc/wiki/NIP.de)
 ###[English description](https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
 
 ***
+###[Editierbare (noch nicht) Spiel-Übersetzungstabelle **Deutsch**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.de)
 
-###Editierbare (noch nicht) Spiel-Übersetzungstabelle **Deutsch**
-###Editable (not yet) Game-Translation-Table **English**
+###[Editable (not yet) Game-Translation-Table **English**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.en)
 
