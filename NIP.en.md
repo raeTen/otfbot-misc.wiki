@@ -24,7 +24,7 @@ _You won't need more information about this game, you'll pickup everything by sp
 
 [NIP via mibbit webchat (browser)](http://widget01.mibbit.com/?server=irc.iz-smart.net&channel=%23nip&noServerNotices=true&noServerMotd=true&forcePrompt=true)
 
-[IRC NIP channel](irc://irc.iz-smart.net)
+[IRC NIP channel](irc://irc.iz-smart.net/#nip)
 
 If you like to know more beforehand, just read on:
 
