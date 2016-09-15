@@ -34,8 +34,8 @@ After all mates have joined the game, the bot will announce the **Quiz-Master** 
 The Quiz-Master turns into spectating the lap after he has completed his sole task to generate the **NIP-Question** and the origin answer.
 Ideally every mate is ready with some NIP-questions at all.
 It also could be arranged that the bot could help out with generating a **NIP-Question** and origin answer by using an optional NIP-Database.
-It's then the Game-Masters decision to use the database by !nipme though he/she won't get a favour point for sending in
-an own self-made NIP-Question/Answer. The **Game-Admin** could set this reward to 2 points by using !nipdouble.
+It's then the Game-Masters decision to use the database by **`!nipme`** though he/she won't get a favour point for sending in
+an own self-made NIP-Question/Answer. The **Game-Admin** could set this reward to [0-5] points by using **`!nipvalue`** right before the game starts the first lap.
 
 You won't need to know everything about the game, the bot conducts the game by verbosity.
 As stated above, you'll pick up everything you have to know to be in by spectating two or three laps.
