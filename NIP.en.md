@@ -38,7 +38,7 @@ It's then the Game-Masters decision to use the database by !nipme though he/she 
 an own self-made NIP-Question/Answer. The **Game-Admin** could set this reward to 2 points by using !nipdouble.
 
 You won't need to know everything about the game, the bot conducts the game by verbosity.
-You'll pick up everything you should to know to be in by spectating two or three laps.
+As stated above, you'll pick up everything you have to know to be in by spectating two or three laps.
 
 ###===== Clues about NIP-question =====
 There is no nostrum on how to create these question. It's no fault if one comes up with apparently incapable **NIP-question**. They could
