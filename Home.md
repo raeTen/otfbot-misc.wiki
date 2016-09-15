@@ -18,7 +18,7 @@ you might want to talk about in [official OTF-bot IRC-channel](irc://irc.freenod
 * lotto.py
 * figlet.py
 * checkbox.py
-* floodprotection.py
+* lib/floodProtect.py
 
 
 ***
