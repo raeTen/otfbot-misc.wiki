@@ -1,5 +1,12 @@
 [NIP Nobody is perfect Game](https://github.com/raeTen/otfbot-misc/wiki/Nobody-is-perfect)
+
+* [Deutsch] (https://github.com/raeTen/otfbot-misc/wiki/NIP.de)
+* [English] (https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
+* [...]
+
+
 ***
+
 **Sources**
 > 
 * [nip.py](https://github.com/raeTen/otfbot-misc/blob/master/nip.py)
