@@ -12,7 +12,7 @@ _Mehr Details braucht man eigentlich gar nicht wissen um mitzuspielen._ Das Spie
 
 [NIP im IRC für nativen Client](irc://irc.iz-smart.net/#nip)
 
-[NIP via iz-smart webchat im Browser](https://webirc2.iz-smart.net/?nick=NIPwebchatter&encoding=utf8?#nip)
+[NIP via iz-smart webchat im Browser](https://webirc2.iz-smart.net/?encoding=utf&nick=Nippie?#nip)
 
 [NIP via mibbit webchat im Browser](http://widget01.mibbit.com/?server=irc.iz-smart.net&channel=%23nip&noServerNotices=true&noServerMotd=true&forcePrompt=true)
 ***
