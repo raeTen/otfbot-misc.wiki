@@ -62,7 +62,7 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist
   * Die Wahl einer falschen Antwort wird mit 0 Punkten belohnt.
   * Mit **drei** Punkten **pro Antwort** wird derjenige belohnt, dessen Antwort von anderen gewählt wurde.
   * Bonus von 2 Punkten gibt es wenn 3 oder mehr eine "eigene" Antwort wählten
-  * Das Selbst-Erstellen der NIP-Frage + Antwort gibt 1 Punkt (oder 2 wenn so konfiguriert)
+  * Das Selbst-Erstellen der NIP-Frage + Antwort gibt 1 Punkt (konfigurierbar [0-5])
 
 
 _Kleiner Hinweis zur Bewertung/Punkteverteilung:_
@@ -101,8 +101,9 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 * **`!autoremove`**    `Hiermit wird  "autoremove" ein/ausgeschaltet (nur Spiel-Admin)`
 * **`!splitpoints`**   `Hiermit wird das Anzeigen der Punkt-Aufschlüsselung ein/ausgeschaltet (nur Spiel-Admin)`
 * **`!gamespeed`**     `Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.`
+* **`!nipvalue [0-5]`** `Der Spiel-Admin kann hiermit den Punktwert für das Erstellen der **NIP-Frage** festlegen, Standard ist 1 Punkt`
 
-* **`!**`nobody`**        `Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden`
+* **`!nobody`**        `Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden`
 * **`!nipme`**         `Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank`
 * **`!skip_question`** `kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren`
 * **`!vote skip`**     `Können alle Mitspieler anwenden um jede NIP-Frage "abzulehnen"`
