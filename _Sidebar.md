@@ -1,4 +1,4 @@
-[NIP Nobody is perfect Game](https://github.com/raeTen/otfbot-misc/wiki/Nobody-is-perfect)
+[NIP N0b0dy is perfect Game](https://github.com/raeTen/otfbot-misc/wiki/N0b0die-is-perfect)
 
 * [Deutsch] (https://github.com/raeTen/otfbot-misc/wiki/NIP.de)
 * [English] (https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
