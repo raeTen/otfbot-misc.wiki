@@ -4,7 +4,7 @@
 ###[English description of the game](https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
 
 ***
-###[Editierbare (noch nicht) Spiel-Übersetzungstabelle **Deutsch**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.de)
+###(noch nicht) [Editierbare (noch nicht) Spiel-Übersetzungstabelle **Deutsch**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.de)
 
-###[Editable (not yet) Game-Translation-Table **English**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.en)
+###(not yet) [Editable Game-Translation-Table **English**](https://github.com/raeTen/otfbot-misc/blob/master/nip_messages.en)
 
