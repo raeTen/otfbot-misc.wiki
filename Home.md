@@ -18,7 +18,7 @@ you might want to talk about in [official OTF-bot IRC-channel](irc://irc.freenod
 * quake3.py ` IRC id3 engine status & rcon plugin `
 * lotto.py ` random generator n from N `
 * figlet.py ` IRC figlet/toilet like output`
-* checkbox.py ` random filling for [ ] ( ) check|radioboxed + configurable decisions`
+* checkbox.py ` random filling for [ ] ( ) check|radioboxes + configurable decisions`
 * lib/floodProtect.py ` bot-command floodprotection, auto-command/suggestion `
 
 
