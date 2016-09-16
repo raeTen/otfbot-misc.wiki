@@ -1,4 +1,5 @@
 ##Welcome to the _otfbot_-misc wiki!
+[[https://github.com/raeTen/otfbot-misc/blob/master/images/4227308_ss.png|alt=NIP]]
 
 Various plugins for the [OTF-bot](https://github.com/otfbot/otfbot)
 
@@ -23,9 +24,7 @@ you might want to talk about in [official OTF-bot IRC-channel](irc://irc.freenod
 
 ***
 ***
-
-
-![](https://avatars3.githubusercontent.com/u/4227308)
+***
 
 
 
