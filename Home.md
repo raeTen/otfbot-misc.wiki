@@ -14,7 +14,7 @@ you might want to talk about in [official OTF-bot IRC-channel](irc://irc.freenod
 
 ***
 
-* nip.py>  ` IRC Quiz Game `
+* nip.py ` IRC Quiz Game `
 * quake3.py ` IRC id3 engine status & rcon plugin `
 * lotto.py ` random generator n from N `
 * figlet.py ` IRC figlet/toilet like output`
