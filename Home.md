@@ -14,12 +14,12 @@ you might want to talk about in [official OTF-bot IRC-channel](irc://irc.freenod
 
 ***
 
-* nip.py
-* quake3.py
-* lotto.py
-* figlet.py
-* checkbox.py
-* lib/floodProtect.py
+* nip.py>  ` IRC Quiz Game `
+* quake3.py ` IRC id3 engine status & rcon plugin `
+* lotto.py ` random generator n from N `
+* figlet.py ` IRC figlet/toilet like output`
+* checkbox.py ` random filling for [ ] ( ) check|radioboxed `
+* lib/floodProtect.py ` bot-command floodprotection, auto-command/suggestion `
 
 
 ***
