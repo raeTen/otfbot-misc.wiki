@@ -103,7 +103,7 @@ c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekomm
 * **`!gamespeed`**     `Wechselt zwischen schnell/normal. Schnell=Der Bot reduziert die Zeit für Fragen und Antworten.`
 * **`!nipvalue [0-5]`** `Der Spiel-Admin kann hiermit den Punktwert für das Erstellen der **NIP-Frage** festlegen, Standard ist 1 Punkt`
 
-* **`!nobody`**        `Ist nobody "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden`
+* **`!nohead`**        `Ist nohead "aktiviert" (nur durch Spiel-Admin) kann man folgende Befehle verwenden`
 * **`!nipme`**         `Erzeugt die **NIP-Frage aus der (eventuell) vorhandenen Datenbank`
 * **`!skip_question`** `kann der Spiel-Admin ausführen um eine weitere Frage aus der DB zu generieren`
 * **`!vote skip`**     `Können alle Mitspieler anwenden um jede NIP-Frage "abzulehnen"`
