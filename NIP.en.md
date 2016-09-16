@@ -1,4 +1,4 @@
-#[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip3.png|alt=NIP]]
+#[[https://github.com/raeTen/otfbot-misc/blob/master/images/nip1.png|alt=NIP]]
 
 ##NoHead is perfect. Conventional IRC-Quizzing could be branded relic.
 
