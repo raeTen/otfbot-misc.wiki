@@ -100,8 +100,8 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 
 * **`!autoremove`**   `The **Game-Admin** could en/disabled autoremoving, which pictures removing mates with no signs of life.`
 * **`!splitpoints`**  `Default the bots resolves distribution of points in detail, the **Game-Admin** could disable it.`
-* **`!gamespeed`**    `Toggles between normal and fast. With "fast" forced response times a halved.`
-* **`!nipvalue [0-5]`**    `The Game-Admin could define another value for sending in the NIP-Question. Default is 1`
+* **`!gamespeed`**    `Toggles between normal and fast. With "fast" forced response times are halved.`
+* **`!nipvalue [0-5]`**    `The Game-Admin could define another worth-value for sending in the NIP-Question. Default is 1 point`
 
 * **`!nohead`**        `Toggles the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)`
 * **`!nipme`**         `Generates the NIP-Question for the current **Game-Master**`
