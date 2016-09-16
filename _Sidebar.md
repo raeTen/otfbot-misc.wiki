@@ -1,4 +1,4 @@
-[NIP NoHead is perfect Game](https://github.com/raeTen/otfbot-misc/wiki/NoHead-is-perfect)
+[NIP NoHead is perfect Game](https://github.com/raeTen/otfbot-misc/wiki/NIP)
 
 * [Deutsch] (https://github.com/raeTen/otfbot-misc/wiki/NIP.de)
 * [English] (https://github.com/raeTen/otfbot-misc/wiki/NIP.en)
