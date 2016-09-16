@@ -103,7 +103,7 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 * **`!gamespeed`**    `Toggles between normal and fast. With "fast" forced response times a halved.`
 * **`!nipvalue [0-5]`**    `The Game-Admin could define another value for sending in the NIP-Question. Default is 1`
 
-* **`!nobody`**        `Toggles the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)`
+* **`!nohead`**        `Toggles the possibility to use the NIP.db as NIP-Question source. Default is disabled (**Game-Admin** only)`
 * **`!nipme`**         `Generates the NIP-Question for the current **Game-Master**`
 * **`!skip_question`** `The **Game-Admin** could force another NIP-Question if a database-generated one is undesired`
 * **`!vote skip`**     `Well, voting for any mate to skip any NIP-Question`
