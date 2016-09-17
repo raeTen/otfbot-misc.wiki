@@ -1,3 +1,4 @@
+#{incore} bot editable decision.txt
 default=ja nein vielleicht niemals
 jnv=ja nein vielleicht niemals
 zeit=jetzt, leich,nachher,morgen,uebermorgen,niemals
