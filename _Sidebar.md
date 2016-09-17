@@ -10,7 +10,7 @@
 **Sources**
 > 
 * [nip.py](https://github.com/raeTen/otfbot-misc/blob/master/nip.py)
-* [quake3.py](https://github.com/raeTen/otfbot-misc/blob/master/quak3.py)
+* [quake3.py](https://github.com/raeTen/otfbot-misc/blob/master/quake3.py)
 * [lotto.py](https://github.com/raeTen/otfbot-misc/blob/master/lotto.py)
 * [figlet.py](https://github.com/raeTen/otfbot-misc/blob/master/figlet.py)
 * [checkbox.py](https://github.com/raeTen/otfbot-misc/blob/master/checkbox.py)
