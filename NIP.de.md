@@ -69,7 +69,7 @@ Eine sehr gute Quelle für das Generieren von NIP-Fragen und Antworten ist
 
 _Kleiner Hinweis zur Bewertung/Punkteverteilung:_
 
-a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll ;-). Defacto ist entscheidenddafür , wer alles in der Spieler-Liste präsent ist (!players  [exklusiv dem "Gamemaster"]).
+a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt manchmal zu Irritationen, wenn z.B. der **Quiz-Meister** oder ein anwesender Nicht-Mitspieler eine Antwort abgibt und sich der entsprechende Mitspieler entrüstet dafür keine Punkte bekommen zu haben. Das ist alles genauso wie es sein soll ;-). Defacto ist entscheidend dafür, wer alles in der Spieler-Liste präsent ist (!players  [exklusiv dem "Gamemaster"]).
 
 b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was im Spielverlaulf keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
