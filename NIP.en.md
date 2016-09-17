@@ -66,7 +66,7 @@ A good resource for conceptions is to use wikipedias random articles [[https://e
 
 ###__Some hints on Scoring__
 
-* The scoring has been tested explicitly. Some situations could emerge confusion, e.g. the **Quiz-Master** votes an answer, and the author of this answer gets enraged about not being scored for. Well, the **Quiz-master** is not in game for the time he is **Quiz-Master**, so (s)he could fire up a selection, but this is not going to be evaluated by the bot.
+* The scoring has been tested explicitly. Some situations could emerge confusion, e.g. the **Quiz-Master** votes an answer, and the author of this answer gets enraged about not being scored for. Well, the **Quiz-master** is not in game for the time he is **Quiz-Master**, so (s)he could fire up a selection, but this is not going to be evaluated by the bot. That goes ditto for mates which are not in the (!)players list.
 
 * Situations with equal answers are confusion-susceptible, too. After game lap, the bot resolves who gave which answer, so the scoring is reproducible.
 
