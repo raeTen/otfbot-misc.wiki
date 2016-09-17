@@ -73,7 +73,7 @@ a) Die Auswertung ist ausführlich getestet und funktioniert prima. Es kommt man
 
 b) Solche Irritationen können auch auftreten, wenn es mehrere gleiche Antworten gibt, was im Spielverlaulf keineswegs ausgeschlossen ist. Der Bot zeigt am Ende der Runde die Zuordnung Frage->Mitspieler, damit die Bewertung maximal transparent und für jeden nachvollziehbar ist.
 
-c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv. Das wäre dann aber auch nur immer ein Punkt für die richtige Antwort
+c) Wenn man selbst keine "falsche" also eigene Antwort abgeliefert hatte, bekommt man auch keine Punkte beim eigentlichen Quizzing, der Bot weist dann aber mit einem Konjunktiv darauf hin. Das betrifft dann aber auch nur immer den einen Trost-Punkt für die originäre Antwort.
 
 
 
