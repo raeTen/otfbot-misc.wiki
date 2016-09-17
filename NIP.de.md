@@ -32,6 +32,8 @@ Der **"Quiz-Meister"** wird in einer chaotischen generierten Reihenfolge aus all
 Es gibt in der neusten Version sogar die Möglichkeit, das Erstellen der **NIP-Frage** dem Bot zu überlassen,
 allerdings bekommt man dann keinen Gefälligkeits-Punkt für das Erstellen der Frage samt Antwort.
 Der reihum gewählte **Quiz-Meister** nimmt ohnehin an der Runde selbst nicht teil, sondern erstellt, bzw. lässt die **NIP-Frage** vom Bot erstellen.Ob Letzteres überhaupt möglich ist, kann vom **Spiel-Admin** aktiviert/deaktiviert werden. 
+Der "Wert" für das Einstellen von NIP-Fragen kann nun auch mit !nipval (nur in der Startphase) vom Spiel-Admin geändert werden, hier gibt es die Möglichkeit zwischen 0-5 Punkten zu wählen, das sollte von allen vereinbart werden.
+Defacto ist das generieren von NIP-Fragen eine Herausforderung und ggf. "nervig". So ist das honorieren davon nur selbstverständlich. Wenn man 5 Punkte dafür bekommt, wird man es lieber tun als wenn es 0 wären.
 
 Zum Mitspielen braucht man eigentlich nur noch wissen, wie so eine **NIP-Frage** idealerweise aussieht und wie man diese generiert. Mit etwas Kreativität und 1-2 Runden im IRC-Kanal zuschauen hat man schnell heraus, wie das Spiel funktioniert und wie sehr es dann Spaß macht.
 
