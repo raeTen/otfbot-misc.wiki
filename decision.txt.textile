@@ -1,4 +1,4 @@
-#{incore} bot editable decision.txt
+#bot {incore} user editable decisions for checkbox plugin
 default=ja nein vielleicht niemals
 jnv=ja nein vielleicht niemals
 zeit=jetzt, leich,nachher,morgen,uebermorgen,niemals
