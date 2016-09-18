@@ -14,6 +14,6 @@
 * [lotto.py](https://github.com/raeTen/otfbot-misc/blob/master/lotto.py)
 * [figlet.py](https://github.com/raeTen/otfbot-misc/blob/master/figlet.py)
 * [checkbox.py](https://github.com/raeTen/otfbot-misc/blob/master/checkbox.py)
-* [floodProtect.py](https://github.com/raeTen/otfbot-misc/blob/master/lib/floodProtect.py)
-* [wiki_body_parser.py](https://github.com/raeTen/otfbot-misc/blob/master/lib/wiki_body_parser.py)
+* [lib/floodProtect.py](https://github.com/raeTen/otfbot-misc/blob/master/lib/floodProtect.py)
+* [lib/wiki_body_parser.py](https://github.com/raeTen/otfbot-misc/blob/master/lib/wiki_body_parser.py)
 
