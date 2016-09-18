@@ -6,5 +6,5 @@
 ***
 ###[Editierbare Spiel-Übersetzungstabelle **Deutsch**](https://github.com/raeTen/otfbot-misc/wiki/nip_messages.de)
 
-###(not yet) [Editable Game-Translation-Table **English**](https://github.com/raeTen/otfbot-misc/wiki/nip_messages.en)
+###[Editable Game-Translation-Table **English**](https://github.com/raeTen/otfbot-misc/wiki/nip_messages.en)
 
