@@ -7,7 +7,7 @@
 #Hopefully they are self-explaining enough, you also might 
 #take a look into the plugin's source
 #most #FOO# substitutes a label_foobar, some #BAR# substitute dynamic values from game
-<pre><code></code></pre>
+<pre><code>
 [optional]
 #name_of_game=TODO
 #hall_of_fame=TODO
