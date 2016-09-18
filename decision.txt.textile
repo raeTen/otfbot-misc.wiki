@@ -8,3 +8,7 @@ trinken=Wasser,Tee,Kaffee,Cola,O-Saft,A-Saft,Lebertran,Brause,Mate
 genehmigung=abgelehnt,angenommen,adacta,Ablage P,spaeter,niemals
 woche=Montag,Dienstag,Mittwoch,Donnerstag,Freitag,Samstag,Sonntag
 stunde=1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 0
+ynm=yes no maybe
+time=now, later, immediately, tommorrow,  day after tommorrow, never ever
+meal=Pizza,lobscouse with mustards,fish and chips,doner kebab,cold kitchen
+drink=apple juice,coffee,tea,water,cod liver oil,mate,sherbet
