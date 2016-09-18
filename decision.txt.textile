@@ -2,7 +2,7 @@
 #space or komma - separated lists - don't mix in a line
 <pre><code>
 jnv=ja nein vielleicht niemals
-zeit=jetzt, gleich,nachher,morgen,uebermorgen,niemals
+zeit=jetzt, gleich,nachher,morgen,übermorgen,niemals
 date=Tee,Kaffee,figgn
 essen=Pizza,Nudeln,Butterbrot,Steak,Salat,Labskaus mit Senf,Krautsalat mit Pommes,Doener,Gyros,Lamacun
 trinken=Wasser,Tee,Kaffee,Cola,O-Saft,A-Saft,Lebertran,Brause,Mate
