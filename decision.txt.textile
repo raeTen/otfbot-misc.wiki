@@ -1,5 +1,6 @@
 #bot user editable decisions for checkbox plugin
 #space or komma - separated lists - don't mix in a line
+<pre><code>
 jnv=ja nein vielleicht niemals
 zeit=jetzt, gleich,nachher,morgen,uebermorgen,niemals
 date=Tee,Kaffee,figgn
