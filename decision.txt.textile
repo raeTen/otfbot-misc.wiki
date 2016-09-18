@@ -1,4 +1,4 @@
-#bot {incore} user editable decisions for checkbox plugin
+#bot user editable decisions for checkbox plugin
 default=ja nein vielleicht niemals
 jnv=ja nein vielleicht niemals
 zeit=jetzt, leich,nachher,morgen,uebermorgen,niemals
@@ -7,3 +7,4 @@ essen=Pizza,Nudeln,Butterbrot,Steak,Salat,Labskaus mit Senf,Krautsalat mit Pomme
 trinken=Wasser,Tee,Kaffee,Cola,O-Saft,A-Saft,Lebertran,Brause,Mate
 genehmigung=abgelehnt,angenommen,adacta,Ablage P,spaeter,niemals
 woche=Montag,Dienstag,Mittwoch,Donnerstag,Freitag,Samstag,Sonntag
+stunde=1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 0
