@@ -81,7 +81,7 @@ msg_lap_end=#UNDERLINE#_-=#BOLD#Ende der Runde#BOLD#=-_#UNDERLINE# #DGREY##ROUND
 msg_game_finished=#BOLD#Spiel beendet.#BOLD# (#DRED##CCHAR#scores#NORM# zeigt den Endstand. #DRED##CCHAR#hof#NORM# die neue Hall of Fame
 msg_end_now=#BOLD#Spielende!
 msg_end_after_lap=#BOLD#Spielende#BOLD# am Ende der #N_LAP#!
-msg_main_question=#N_GAMEMASTER# fragt:#LGREEN##QUESTION#
+msg_main_question=#N_GAMEMASTER# fragt #LGREEN##QUESTION#
 msg_get_answers=Schickt mir eure #BOLD#'falschen'#BOLD# Antworten! ~#RESTTIME# Sek. Zeit#DGREY#  (/msg #BOTNICK# eure Antwort)
 msg_lap_init=#N_LAP# #BOLD# #ROUNDOFGAME# #BOLD# mit:#ALLPLAYERNAMES# 
 msg_get_question=Schick' mir deine #NIPQUESTION#. ~#RESTTIME# Sek. Zeit! #DGREY# (/msg #BOTNICK# #NIPQUESTION#)
