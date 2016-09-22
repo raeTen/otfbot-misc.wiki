@@ -22,7 +22,7 @@ msg_help_nipbuffer_main=Ich verstehe #BOLD#jederzeit#BOLD# im query !h !a !q !t 
 msg_help_nipbuffer_detail=Eine gespeicherte Frage+Antwort wird dann automatisch verwendet, wenn Du als #GAMEMASTER# an der Reihe bist.
 msg_help_nipbuffer_detail_2=Die Speicherung ist jederzeit überschreibbar.
 [status]
-status_run=läuft?____
+status_run=läuft?____%&;
 status_isin=Du bist immer noch ein #PLAYER#.
 status_is_gamemaster=du bist #GAMEMASTER#.
 status_is_gameadmin=du bist #GAMEADMIN#.
