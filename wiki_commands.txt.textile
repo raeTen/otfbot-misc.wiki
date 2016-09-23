@@ -1,0 +1,81 @@
+#bot user editable commands for wiki_commands plugin
+#command=action with USER replaced as invoker
+#command_=action with OTHER replaced as given parameter
+<pre><code>
+linux=installiert jetzt das gute™ Linux ® bei USER.
+linux_=installiert jetzt das gute™ Linux ® bei OTHER.
+linux_install=unterstuetzt USER bei der Installation des einzigen Betriebssystem Linux™
+linux_install_=unterstuetzt OTHER bei der Installation des einzigen Betriebssystem Linux™
+lulz=did it for the █▄ █▄█ █▄ ▀█▄
+lulz_=meint: OTHER did it for the  █▄ █▄█ █▄ ▀█▄
+macosx=formatiert die Systemplatte und installiert das einzig wahre Betrübssystem: Mac OS X.
+macosx_=formatiert OTHER's Systemplatte und installiert das einzig wahre Betrübssyste: Mac OS X.
+osx=installiert OSX bei USER, und USER freut sich über ein stabiles™ und virenfreies ® System.
+osx_=installiert OSX bei OTHER, und OTHER freut sich jetzt über ein stabiles™ und virenfreies ® System.
+sony=ersetzt heimlich die Akkus aller Notebooks von Chattern durch welche von Sony, hihi.
+sony_=ersetzt heimlich die Akkus im Notebook von OTHER durch welche von Sony, hihi.
+skype=telefoniert mit USER, Gott und der Welt
+skype_=verdonnert OTHER dazu sich ein Headset zu verschaffen und mit USER zu skypen
+vista=USER, wähle aus dem reichhaltigen Angebot des Weltmarktführers: Windows Vista Starter Edition, Windows Vista Home N Edition (Europe only), Windows Vista Home Basic Edition, Windows Vista Home Premium Edition, Windows Vista Professional N Edition (Europe only), Windows Vista Professional Edition, Windows Vista Small Business Edition, Windows Vista Enterprise Edition, Windows Vista Ultimate Edition, Windows Vista Emule Edition
+vista_=zwingt OTHER, aus dem reichhaltigen Angebot des Weltmarktführers eine OS-Version auszuwählen: Windows Vista Starter Edition, Windows Vista Home N Edition (Europe only), Windows Vista Home Basic Edition, Windows Vista Home Premium Edition, Windows Vista Professional N Edition (Europe only), Windows Vista Professional Edition, Windows Vista Small Business Edition, Windows Vista Enterprise Edition, Windows Vista Ultimate Edition, Windows Vista Emule Edition
+windows=installiert jetzt das böse™ Windows(R)
+windows_=installiert jetzt das böse™ Windows(R) XP(TM) Home (C) bei OTHER und freut sich, dass der MBR bei OTHER wieder auf Microsoft geeicht ist.
+rauch= zündet für USER eine **ERNTE23** an
+rauch_=zündet für OTHER eine**ERNTE23**an
+ttl=schmückt den Raum mit Trantütenlametta
+ttl_=bewirft OTHER mit Trantütenlametta
+wasser=holt USER ein Glas Mineralwasser, nicht zu kuehl.
+wasser_=holt OTHER ein Glas Minealwasser.
+schnee=verlautbart, das ist kein Drogen-Kanal!
+schnee_=oeffnet seinen Mantel und bietet OTHER etwas Koks zum Schnaeppchenpreis an.
+sonnenliege=verfrachtet USER auf eine Liege auf die Channelterasse, in die pralle Sonne.
+sonnenliege_=verfrachtet OTHER auf eine Liege auf die Channelterasse, in die pralle Sonne.
+brandsalbe=reicht USER eine grosse Dose Brandgel
+brandsalbe_=reicht OTHER eine grosse Dose Brandgel.
+drumstick=geht zu seiner Schießbude eine Runde trommeln!
+drumstick_=klaut USER die sticks und benutzt den Kopf von OTHER für einen sagenhaften Trollwirbel.
+gefaengnis=steckt USER ins Gefängnis. Dank einer letzten "Sie kommen aus dem Gefaengnis frei" Karte, kann USER sich jedoch noch einmal retten.
+gefaengnis_=steckt OTHER ins Gefaengnis. Dank einer letzten "Sie kommen aus dem Gefaengnis frei" Karte, kann OTHER sich jedoch noch einmal retten.
+rakete=befeuert die Zündschnur einer Silvesterrakete ab
+rakete_=schießt eine Silvesterrakete auf OTHER ab und sieht wie sie äxplohdiehrt!
+beten=stimmt ein gemeinsames Gebet an, um USER zu segnen.
+beten_=stimmt ein gemeinsames Gebet an, um OTHER zu segnen.
+root=.oO(USER ist ROOT und darf das!11)
+root_=.oO(OTHER ist ROOT und darf das!11)
+hacken=gibt USER Brennholz zum hacken.
+hacken_=gibt OTHER USERs Brennholz zum hacken.
+luege=glaubt USER kein Wort.
+luege_=glaubt OTHER kein Wort.
+otto=hat Durchfall und scheisst den Channel voll....
+otto_=verkündet: OTHER hat Durchfall und scheisst den Channel voll....
+grapsch=löscht das e-PROM des Grapschers mit UV-Licht und überschreibt seinen bootloader.
+grapsch_=sieht wie sich OTHER selbst befummelt.
+schachmatt=setzt USER in drei Zuegen schachmatt.
+schachmatt_=setzt OTHER in drei Zuegen schachmatt.
+schalter=macht das Licht aus.
+schalter_=schaltet OTHER ein.
+illuminati=berechnet den code für USER : print(illuminati[0:3])
+illuminati_=schiebt OTHER Heinos Arschkarte heimlich in die Hose
+google=Installiert USER das GUTE startpage OS auf seinem Pc und freut sich über das wahre Datenbewusstsein.
+google=Empfiehlt USER !startpage !quickie !metager !metager2 !metager3.
+google_=Empfiehlt USER !startpage !quickie !metager !metager2 !metager3.
+gockel_=http://google.de/search?q=OTHER
+gockel=fragt USER ob wirklich etwas gesucht wird.
+metager=bezichtigt USER des nicht Suchen-Wollens.
+metager_=http://metager2.de/search/index.php?ses=web&q=OTHER
+metager1=bezichtigt USER des nicht Suchen-Wollens.
+metager1_=http://metager2.de/search/index.php?ses=web&q=OTHER
+metager2=bezichtigt USER des nicht Suchen-Wollens.
+metager2_=http://metager2.de/search/index.php?ses=web&q=OTHER
+metager3=bezichtigt USER des nicht Suchen-Wollens.
+metager3_=https://metager.de/meta/cgi-bin/beta/meta.ger3?eingabe=OTHER
+heisesearch="!hsearch OTHER" erzeugt einen link für suche im heise-newsticker.
+heisesearch_=http://www.heise.de/suche/?q=OTHER&search_submit=Suchen&rm=search&channel=newsticker
+leo=http://dict.leo.org/
+leo_=http://dict.leo.org/?search=OTHER&lang=de
+beolingus==bezichtigt USER des nicht Suchen-Wollens.
+beolingus_=http://dict.tu-chemnitz.de/ leo alternative
+startpage=Installiert USER das GUTE Startpage OS auf seinem Pc und freut sich, dass USERs Daten gar nicht gespeichert werden.
+startpage_=https://startpage.com/do/search?query=OTHER
+yt=USER, versuche es mit WORT+WORT+WORT ;D
+yt_=http://www.youtube.com/results?search_query=OTHER
