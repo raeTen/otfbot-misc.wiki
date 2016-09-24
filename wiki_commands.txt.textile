@@ -2,6 +2,8 @@
 #command=action with USER replaced as invoker
 #command_=action with OTHER replaced as given parameter
 <pre><code>
+kaffee=holt von reichen brasilianischen Bauern geerntete Kaffeebohnen, röstet und mahlt sie und bereitet USER einen superfrischen Kaffee zu.
+kaffee_=holt von reichen mexikanischen Bauern geerntete Kaffeebohnen, röstet und mahlt sie und bereitet OTHER einen superfrischen Kaffee zu.
 linux=installiert jetzt das gute™ Linux ® bei USER.
 linux_=installiert jetzt das gute™ Linux ® bei OTHER.
 linux_install=unterstuetzt USER bei der Installation des einzigen Betriebssystem Linux™
