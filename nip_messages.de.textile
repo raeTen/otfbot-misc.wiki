@@ -98,7 +98,7 @@ msg_admin_misc=#GAMEADMIN# kann nur zwischen den Runden ein/aussteigen
 msg_admin_needed= Das darf nur der #GAMEADMIN# #N_GAMEADMIN#
 msg_admin_game_init=Du bist nun #GAMEADMIN#! Richtig los geht's mit erneutem #DRED##BOLD##CCHAR#startgame.
 msg_init_request=Den #BOLD#Willen#BOLD# bei #NAMEOFGAME# mitzumischen, mit einem #BOLD##UNDERLINE##JOINKEY##UNDERLINE##BOLD# bekräftigen!
-msg_init_nipvalue=Das Erstellen der #NIPQUESTION# ist #NIPVALUE# #POINT# wert. #N_GAMEADMIN# kann das mit #CCHAR#nipvalue [0-5] ändern!
+msg_init_nipvalue=Das Erstellen der #NIPQUESTION# ist #NIPVALUE# #POINT# wert.Fehlende Frage kostet #NIPPUNISH# #POINT#  #N_GAMEADMIN# kann das mit #CCHAR#nipvalue [0-5] [0-5] ändern!
 msg_end_lap=#UNDERLINE#_-=#BOLD#Ende der Runde#BOLD#=-_#UNDERLINE# #DGREY##ROUNDOFGAME#
 msg_few_players_1=#N_GAMEADMIN#: Zuwenig #PLAYERS#! Mindestens #MINPLAYERS# müssen mitspielen. #BOLD##UNDERLINE# #JOINKEY# #UNDERLINE##BOLD# #JOINKEY# #JOINKEY#!
 msg_voted_end_misc_2=Demokratie felst: #BOLD##CCHAR#vote end
