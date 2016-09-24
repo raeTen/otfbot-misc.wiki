@@ -98,7 +98,7 @@ msg_admin_misc=#GAMEADMIN# part join will work between #N_LAP# only.
 msg_admin_needed= Only the #GAMEADMIN# #N_GAMEADMIN# is allowed to do so.
 msg_admin_game_init=You are now #GAMEADMIN#! Collect players and type in another #DRED##BOLD##CCHAR#startgame
 msg_init_request=@#BOLD#all#BOLD# Your will to meddle with #NAMEOFGAME# could be fortified by #BOLD##UNDERLINE##JOINKEY##UNDERLINE##BOLD#!
-msg_init_nipvalue=Sending in a #NIPQUESTION# will be rewarded with #NIPVALUE# #POINT#. #N_GAMEADMIN# might change this by #CCHAR#nipvalue [0-5]!
+msg_init_nipvalue=Sending in a #NIPQUESTION# will be rewarded with #NIPVALUE# #POINT#. Missing question costs #NIPPUNISH# #POINT# #N_GAMEADMIN# might change this by #CCHAR#nipvalue [0-5] [0-5]!
 msg_end_lap=#UNDERLINE#_-=#BOLD#End of Lap#BOLD#=-_#UNDERLINE# #DGREY##ROUNDOFGAME#
 msg_few_players_1=#N_GAMEADMIN# Not enough #PLAYERS#. At least #MINPLAYERS# have to join! #BOLD##UNDERLINE# #JOINKEY# #UNDERLINE##BOLD# #JOINKEY# #JOINKEY#!
 msg_voted_end_misc_2=Democracy rules  #BOLD##CCHAR#vote end
